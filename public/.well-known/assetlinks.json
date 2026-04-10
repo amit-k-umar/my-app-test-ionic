@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "club.urbanparents.app",
+      "sha256_cert_fingerprints": [
+        "77:DF:5E:F1:F3:AE:66:49:00:85:82:67:CD:F0:7E:68:DA:AF:28:10:8E:53:D9:0F:40:38:E1:AA:90:2F:71:4F"
+      ]
+    }
+  }
+]
